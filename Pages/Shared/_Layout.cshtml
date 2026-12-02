@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiber Optics</title>
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+</head>
+<body data-page="@ViewData["Page"]">
+<header>
+<a class="brand" href="/">&#9679; <span data-i="brand"></span></a>
+<nav>
+<a href="/" data-i="n_home" class="@(ViewData["Page"]?.ToString()=="home"?"on":"")"></a>
+<a href="/How" data-i="n_how" class="@(ViewData["Page"]?.ToString()=="how"?"on":"")"></a>
+<a href="/Types" data-i="n_types" class="@(ViewData["Page"]?.ToString()=="types"?"on":"")"></a>
+<a href="/Uses" data-i="n_uses" class="@(ViewData["Page"]?.ToString()=="uses"?"on":"")"></a>
+<a href="/Contact" data-i="n_contact" class="@(ViewData["Page"]?.ToString()=="contact"?"on":"")"></a>
+</nav>
+<button id="lang" type="button">English</button>
+</header>
+<main>@RenderBody()</main>
+<footer data-i="foot"></footer>
+<script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>
