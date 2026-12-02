@@ -1,5 +1,5 @@
 // CONTACT_EMAIL: replace with the real address before going live.
-const CONTACT_EMAIL = "info@example.com";
+const CONTACT_EMAIL = "kerop411@gmail.com";
 const T = {
 ar: {
 brand:"الألياف الضوئية", n_home:"الرئيسية", n_how:"بتشتغل إزاي", n_types:"الأنواع", n_uses:"الاستخدامات", n_contact:"تواصل معانا",
@@ -23,7 +23,6 @@ u2t:"مراكز البيانات", u2p:"آلاف السيرفرات بتتوصل
 u3t:"الطب", u3p:"المناظير الطبية بتستخدم ألياف عشان توصّل الضوء جوه الجسم وترجّع الصورة للدكتور.",
 u4t:"التليفزيون والصناعة", u4p:"نقل قنوات البث، وحساسات في المصانع والكباري بتقيس الحرارة والإجهاد.",
 k_t:"تواصل معانا", k_p:"ابعتلنا رسالتك وهنرد عليك في أقرب وقت.", k_name:"الاسم", k_mail:"الإيميل", k_msg:"رسالتك", k_send:"ابعت",
-k_note:"الزرار ده بيفتح تطبيق الإيميل عندك برسالة جاهزة. الموقع نفسه مبيخزنش أي بيانات."
 },
 en: {
 brand:"Fiber Optics", n_home:"Home", n_how:"How it works", n_types:"Types", n_uses:"Uses", n_contact:"Contact",
@@ -47,7 +46,6 @@ u2t:"Data centers", u2p:"Thousands of servers are connected by short, very fast 
 u3t:"Medicine", u3p:"Endoscopes use fibers to carry light inside the body and bring the image back to the doctor.",
 u4t:"TV and industry", u4p:"Carrying broadcast channels, and sensors in factories and bridges that measure heat and strain.",
 k_t:"Contact us", k_p:"Send us a message and we will reply as soon as we can.", k_name:"Name", k_mail:"Email", k_msg:"Your message", k_send:"Send",
-k_note:"This button opens your email app with a ready message. The site itself stores no data."
 }};
 let L = new URLSearchParams(location.search).get("lang") || localStorage.lang || "ar";
 const $ = s => document.querySelector(s);
@@ -58,7 +56,6 @@ function render() {
   document.title = t.brand;
   $("#lang").textContent = L == "ar" ? "English" : "العربية";
   document.querySelectorAll("[data-i]").forEach(e => e.textContent = t[e.dataset.i]);
-  if ($("#cnote")) $("#cnote").textContent = t.k_note;
   if ($("#km")) calc(); if ($("#ang")) draw();
 }
 $("#lang").onclick = () => { L = L == "ar" ? "en" : "ar"; localStorage.lang = L; render(); };
